@@ -1,6 +1,6 @@
-![GKE loves Let’s Encrypt!](img/gke-letsencrypt.png)
+![GKE loves Let’s Encrypt!](img/Pfortner.png)
 
-# Let’s Encrypt on GKE
+# Pfortner
 
 [GKE] (Google Kubernetes Engine) does not offer an out-of-the-box HTTPS solution
 or TLS/SSL certificates for your websites today:
